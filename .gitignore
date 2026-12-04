@@ -13,3 +13,4 @@ Thumbs.db
 *.log
 logs/
 .ipynb_checkpoints/
+venv/
