@@ -25,12 +25,12 @@ jobs:
 
     steps:
       - name: Step 1 — Checkout code from GitHub
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
 
-      - name: Step 2 — Install Python 3.10
-        uses: actions/setup-python@v4
+      - name: Step 2 — Install Python 3.13
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: "3.13"
 
       - name: Step 3 — Install all libraries
         run: pip install -r requirements.txt
@@ -65,12 +65,12 @@ jobs:
 
     steps:
       - name: Step 1 — Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
 
       - name: Step 2 — Install Python and train model
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: "3.13"
 
       - name: Step 3 — Install libraries and train
         run: |
