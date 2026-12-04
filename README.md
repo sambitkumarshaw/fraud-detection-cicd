@@ -1,6 +1,6 @@
 # Fraud Detection — CI/CD Project
 
-**Author: Suresh D R | AI Product Developer & Technology Mentor**
+**Author: Sambit kumar shaw**
 *MLOps Syllabus — Deploy and Retrain ML Models on AWS*
 
 ## Quick Start
